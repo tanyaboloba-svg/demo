@@ -266,6 +266,8 @@ button, input { font: inherit; color: inherit; }
 
 @media (max-width: 380px) { .meter { display: none; } }
 @media (min-width: 700px) {
+  .halls { display: flex; flex-direction: column; }
+  .halls > .strip { order: 1; }
   .readouts { padding-left: 40px; padding-right: 40px; }
 
   .slots { grid-template-columns: repeat(6, 1fr); }
